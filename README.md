@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0417-pacific-atlantic-water-flow](https://github.com/JOEL7034/LeetCode/tree/master/0417-pacific-atlantic-water-flow) |
 | [0733-flood-fill](https://github.com/JOEL7034/LeetCode/tree/master/0733-flood-fill) |
 | [0781-rabbits-in-forest](https://github.com/JOEL7034/LeetCode/tree/master/0781-rabbits-in-forest) |
+| [1514-path-with-maximum-probability](https://github.com/JOEL7034/LeetCode/tree/master/1514-path-with-maximum-probability) |
 | [1901-find-a-peak-element-ii](https://github.com/JOEL7034/LeetCode/tree/master/1901-find-a-peak-element-ii) |
 ## String
 |  |
@@ -251,19 +252,23 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0207-course-schedule](https://github.com/JOEL7034/LeetCode/tree/master/0207-course-schedule) |
 | [0743-network-delay-time](https://github.com/JOEL7034/LeetCode/tree/master/0743-network-delay-time) |
+| [1514-path-with-maximum-probability](https://github.com/JOEL7034/LeetCode/tree/master/1514-path-with-maximum-probability) |
 | [1971-find-if-path-exists-in-graph](https://github.com/JOEL7034/LeetCode/tree/master/1971-find-if-path-exists-in-graph) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
 | [0743-network-delay-time](https://github.com/JOEL7034/LeetCode/tree/master/0743-network-delay-time) |
+| [1514-path-with-maximum-probability](https://github.com/JOEL7034/LeetCode/tree/master/1514-path-with-maximum-probability) |
 ## Shortest Path
 |  |
 | ------- |
 | [0743-network-delay-time](https://github.com/JOEL7034/LeetCode/tree/master/0743-network-delay-time) |
+| [1514-path-with-maximum-probability](https://github.com/JOEL7034/LeetCode/tree/master/1514-path-with-maximum-probability) |
 ## Dijkstra's Algorithm
 |  |
 | ------- |
 | [0743-network-delay-time](https://github.com/JOEL7034/LeetCode/tree/master/0743-network-delay-time) |
+| [1514-path-with-maximum-probability](https://github.com/JOEL7034/LeetCode/tree/master/1514-path-with-maximum-probability) |
 ## Quicksort
 |  |
 | ------- |
