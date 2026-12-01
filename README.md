@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/JOEL7034/LeetCode/tree/master/0217-contains-duplicate) |
 | [0416-partition-equal-subset-sum](https://github.com/JOEL7034/LeetCode/tree/master/0416-partition-equal-subset-sum) |
 | [0417-pacific-atlantic-water-flow](https://github.com/JOEL7034/LeetCode/tree/master/0417-pacific-atlantic-water-flow) |
+| [0781-rabbits-in-forest](https://github.com/JOEL7034/LeetCode/tree/master/0781-rabbits-in-forest) |
 | [1901-find-a-peak-element-ii](https://github.com/JOEL7034/LeetCode/tree/master/1901-find-a-peak-element-ii) |
 ## String
 |  |
@@ -83,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/JOEL7034/LeetCode/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/JOEL7034/LeetCode/tree/master/0070-climbing-stairs) |
 | [0171-excel-sheet-column-number](https://github.com/JOEL7034/LeetCode/tree/master/0171-excel-sheet-column-number) |
+| [0781-rabbits-in-forest](https://github.com/JOEL7034/LeetCode/tree/master/0781-rabbits-in-forest) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -209,6 +211,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/JOEL7034/LeetCode/tree/master/0141-linked-list-cycle) |
 | [0169-majority-element](https://github.com/JOEL7034/LeetCode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/JOEL7034/LeetCode/tree/master/0217-contains-duplicate) |
+| [0781-rabbits-in-forest](https://github.com/JOEL7034/LeetCode/tree/master/0781-rabbits-in-forest) |
 ## Counting
 |  |
 | ------- |
@@ -290,4 +293,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/JOEL7034/LeetCode/tree/master/0022-generate-parentheses) |
+## Greedy
+|  |
+| ------- |
+| [0781-rabbits-in-forest](https://github.com/JOEL7034/LeetCode/tree/master/0781-rabbits-in-forest) |
 <!---LeetCode Topics End-->
