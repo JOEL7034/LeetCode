@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/JOEL7034/LeetCode/tree/master/0217-contains-duplicate) |
 | [0416-partition-equal-subset-sum](https://github.com/JOEL7034/LeetCode/tree/master/0416-partition-equal-subset-sum) |
 | [0417-pacific-atlantic-water-flow](https://github.com/JOEL7034/LeetCode/tree/master/0417-pacific-atlantic-water-flow) |
+| [1901-find-a-peak-element-ii](https://github.com/JOEL7034/LeetCode/tree/master/1901-find-a-peak-element-ii) |
 ## String
 |  |
 | ------- |
@@ -69,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0035-search-insert-position](https://github.com/JOEL7034/LeetCode/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/JOEL7034/LeetCode/tree/master/0069-sqrtx) |
+| [1901-find-a-peak-element-ii](https://github.com/JOEL7034/LeetCode/tree/master/1901-find-a-peak-element-ii) |
 ## Math
 |  |
 | ------- |
@@ -231,6 +233,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0064-minimum-path-sum](https://github.com/JOEL7034/LeetCode/tree/master/0064-minimum-path-sum) |
 | [0200-number-of-islands](https://github.com/JOEL7034/LeetCode/tree/master/0200-number-of-islands) |
 | [0417-pacific-atlantic-water-flow](https://github.com/JOEL7034/LeetCode/tree/master/0417-pacific-atlantic-water-flow) |
+| [1901-find-a-peak-element-ii](https://github.com/JOEL7034/LeetCode/tree/master/1901-find-a-peak-element-ii) |
 ## Graph Theory
 |  |
 | ------- |
