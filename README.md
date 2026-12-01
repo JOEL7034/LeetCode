@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/JOEL7034/LeetCode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/JOEL7034/LeetCode/tree/master/0027-remove-element) |
 | [0035-search-insert-position](https://github.com/JOEL7034/LeetCode/tree/master/0035-search-insert-position) |
+| [0049-group-anagrams](https://github.com/JOEL7034/LeetCode/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/JOEL7034/LeetCode/tree/master/0053-maximum-subarray) |
 | [0056-merge-intervals](https://github.com/JOEL7034/LeetCode/tree/master/0056-merge-intervals) |
 | [0059-spiral-matrix-ii](https://github.com/JOEL7034/LeetCode/tree/master/0059-spiral-matrix-ii) |
@@ -32,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0014-longest-common-prefix](https://github.com/JOEL7034/LeetCode/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/JOEL7034/LeetCode/tree/master/0020-valid-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/JOEL7034/LeetCode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0049-group-anagrams](https://github.com/JOEL7034/LeetCode/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/JOEL7034/LeetCode/tree/master/0058-length-of-last-word) |
 | [0067-add-binary](https://github.com/JOEL7034/LeetCode/tree/master/0067-add-binary) |
 | [0125-valid-palindrome](https://github.com/JOEL7034/LeetCode/tree/master/0125-valid-palindrome) |
@@ -114,6 +116,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/JOEL7034/LeetCode/tree/master/0049-group-anagrams) |
 | [0056-merge-intervals](https://github.com/JOEL7034/LeetCode/tree/master/0056-merge-intervals) |
 | [0088-merge-sorted-array](https://github.com/JOEL7034/LeetCode/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/JOEL7034/LeetCode/tree/master/0169-majority-element) |
@@ -196,6 +199,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/JOEL7034/LeetCode/tree/master/0049-group-anagrams) |
 | [0141-linked-list-cycle](https://github.com/JOEL7034/LeetCode/tree/master/0141-linked-list-cycle) |
 | [0169-majority-element](https://github.com/JOEL7034/LeetCode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/JOEL7034/LeetCode/tree/master/0217-contains-duplicate) |
