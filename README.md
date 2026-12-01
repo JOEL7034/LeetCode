@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/JOEL7034/LeetCode/tree/master/0067-add-binary) |
 | [0125-valid-palindrome](https://github.com/JOEL7034/LeetCode/tree/master/0125-valid-palindrome) |
 | [0171-excel-sheet-column-number](https://github.com/JOEL7034/LeetCode/tree/master/0171-excel-sheet-column-number) |
+| [1447-simplified-fractions](https://github.com/JOEL7034/LeetCode/tree/master/1447-simplified-fractions) |
 ## Trie
 |  |
 | ------- |
@@ -86,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/JOEL7034/LeetCode/tree/master/0070-climbing-stairs) |
 | [0171-excel-sheet-column-number](https://github.com/JOEL7034/LeetCode/tree/master/0171-excel-sheet-column-number) |
 | [0781-rabbits-in-forest](https://github.com/JOEL7034/LeetCode/tree/master/0781-rabbits-in-forest) |
+| [1447-simplified-fractions](https://github.com/JOEL7034/LeetCode/tree/master/1447-simplified-fractions) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -301,4 +303,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0781-rabbits-in-forest](https://github.com/JOEL7034/LeetCode/tree/master/0781-rabbits-in-forest) |
+## Number Theory
+|  |
+| ------- |
+| [1447-simplified-fractions](https://github.com/JOEL7034/LeetCode/tree/master/1447-simplified-fractions) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1447-simplified-fractions](https://github.com/JOEL7034/LeetCode/tree/master/1447-simplified-fractions) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1447-simplified-fractions](https://github.com/JOEL7034/LeetCode/tree/master/1447-simplified-fractions) |
 <!---LeetCode Topics End-->
