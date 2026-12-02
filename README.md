@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0733-flood-fill](https://github.com/JOEL7034/LeetCode/tree/master/0733-flood-fill) |
 | [0781-rabbits-in-forest](https://github.com/JOEL7034/LeetCode/tree/master/0781-rabbits-in-forest) |
 | [1202-smallest-string-with-swaps](https://github.com/JOEL7034/LeetCode/tree/master/1202-smallest-string-with-swaps) |
+| [1357-apply-discount-every-n-orders](https://github.com/JOEL7034/LeetCode/tree/master/1357-apply-discount-every-n-orders) |
 | [1514-path-with-maximum-probability](https://github.com/JOEL7034/LeetCode/tree/master/1514-path-with-maximum-probability) |
 | [1901-find-a-peak-element-ii](https://github.com/JOEL7034/LeetCode/tree/master/1901-find-a-peak-element-ii) |
 ## String
@@ -235,6 +236,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/JOEL7034/LeetCode/tree/master/0217-contains-duplicate) |
 | [0781-rabbits-in-forest](https://github.com/JOEL7034/LeetCode/tree/master/0781-rabbits-in-forest) |
 | [1202-smallest-string-with-swaps](https://github.com/JOEL7034/LeetCode/tree/master/1202-smallest-string-with-swaps) |
+| [1357-apply-discount-every-n-orders](https://github.com/JOEL7034/LeetCode/tree/master/1357-apply-discount-every-n-orders) |
 ## Counting
 |  |
 | ------- |
@@ -349,6 +351,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0232-implement-queue-using-stacks](https://github.com/JOEL7034/LeetCode/tree/master/0232-implement-queue-using-stacks) |
+| [1357-apply-discount-every-n-orders](https://github.com/JOEL7034/LeetCode/tree/master/1357-apply-discount-every-n-orders) |
 ## Queue
 |  |
 | ------- |
