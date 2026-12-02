@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1357-apply-discount-every-n-orders](https://github.com/JOEL7034/LeetCode/tree/master/1357-apply-discount-every-n-orders) |
 | [1514-path-with-maximum-probability](https://github.com/JOEL7034/LeetCode/tree/master/1514-path-with-maximum-probability) |
 | [1901-find-a-peak-element-ii](https://github.com/JOEL7034/LeetCode/tree/master/1901-find-a-peak-element-ii) |
+| [3411-maximum-subarray-with-equal-products](https://github.com/JOEL7034/LeetCode/tree/master/3411-maximum-subarray-with-equal-products) |
 ## String
 |  |
 | ------- |
@@ -101,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1201-ugly-number-iii](https://github.com/JOEL7034/LeetCode/tree/master/1201-ugly-number-iii) |
 | [1447-simplified-fractions](https://github.com/JOEL7034/LeetCode/tree/master/1447-simplified-fractions) |
 | [3360-stone-removal-game](https://github.com/JOEL7034/LeetCode/tree/master/3360-stone-removal-game) |
+| [3411-maximum-subarray-with-equal-products](https://github.com/JOEL7034/LeetCode/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -339,6 +341,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1201-ugly-number-iii](https://github.com/JOEL7034/LeetCode/tree/master/1201-ugly-number-iii) |
 | [1447-simplified-fractions](https://github.com/JOEL7034/LeetCode/tree/master/1447-simplified-fractions) |
+| [3411-maximum-subarray-with-equal-products](https://github.com/JOEL7034/LeetCode/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Euclidean Algorithm
 |  |
 | ------- |
@@ -366,4 +369,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/JOEL7034/LeetCode/tree/master/1201-ugly-number-iii) |
+## Sliding Window
+|  |
+| ------- |
+| [3411-maximum-subarray-with-equal-products](https://github.com/JOEL7034/LeetCode/tree/master/3411-maximum-subarray-with-equal-products) |
+## Enumeration
+|  |
+| ------- |
+| [3411-maximum-subarray-with-equal-products](https://github.com/JOEL7034/LeetCode/tree/master/3411-maximum-subarray-with-equal-products) |
 <!---LeetCode Topics End-->
