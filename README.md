@@ -53,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1202-smallest-string-with-swaps](https://github.com/JOEL7034/LeetCode/tree/master/1202-smallest-string-with-swaps) |
 | [1447-simplified-fractions](https://github.com/JOEL7034/LeetCode/tree/master/1447-simplified-fractions) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/JOEL7034/LeetCode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
+| [2243-calculate-digit-sum-of-a-string](https://github.com/JOEL7034/LeetCode/tree/master/2243-calculate-digit-sum-of-a-string) |
 ## Trie
 |  |
 | ------- |
@@ -116,6 +117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0059-spiral-matrix-ii](https://github.com/JOEL7034/LeetCode/tree/master/0059-spiral-matrix-ii) |
 | [0067-add-binary](https://github.com/JOEL7034/LeetCode/tree/master/0067-add-binary) |
+| [2243-calculate-digit-sum-of-a-string](https://github.com/JOEL7034/LeetCode/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3360-stone-removal-game](https://github.com/JOEL7034/LeetCode/tree/master/3360-stone-removal-game) |
 ## Dynamic Programming
 |  |
