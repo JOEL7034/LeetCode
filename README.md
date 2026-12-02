@@ -52,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0171-excel-sheet-column-number](https://github.com/JOEL7034/LeetCode/tree/master/0171-excel-sheet-column-number) |
 | [1202-smallest-string-with-swaps](https://github.com/JOEL7034/LeetCode/tree/master/1202-smallest-string-with-swaps) |
 | [1447-simplified-fractions](https://github.com/JOEL7034/LeetCode/tree/master/1447-simplified-fractions) |
+| [2124-check-if-all-as-appears-before-all-bs](https://github.com/JOEL7034/LeetCode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 ## Trie
 |  |
 | ------- |
