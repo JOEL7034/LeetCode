@@ -51,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/JOEL7034/LeetCode/tree/master/0125-valid-palindrome) |
 | [0168-excel-sheet-column-title](https://github.com/JOEL7034/LeetCode/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/JOEL7034/LeetCode/tree/master/0171-excel-sheet-column-number) |
+| [0420-strong-password-checker](https://github.com/JOEL7034/LeetCode/tree/master/0420-strong-password-checker) |
 | [1202-smallest-string-with-swaps](https://github.com/JOEL7034/LeetCode/tree/master/1202-smallest-string-with-swaps) |
 | [1447-simplified-fractions](https://github.com/JOEL7034/LeetCode/tree/master/1447-simplified-fractions) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/JOEL7034/LeetCode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
@@ -289,6 +290,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0420-strong-password-checker](https://github.com/JOEL7034/LeetCode/tree/master/0420-strong-password-checker) |
 | [0743-network-delay-time](https://github.com/JOEL7034/LeetCode/tree/master/0743-network-delay-time) |
 | [1514-path-with-maximum-probability](https://github.com/JOEL7034/LeetCode/tree/master/1514-path-with-maximum-probability) |
 ## Shortest Path
@@ -342,6 +344,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0420-strong-password-checker](https://github.com/JOEL7034/LeetCode/tree/master/0420-strong-password-checker) |
 | [0781-rabbits-in-forest](https://github.com/JOEL7034/LeetCode/tree/master/0781-rabbits-in-forest) |
 ## Number Theory
 |  |
