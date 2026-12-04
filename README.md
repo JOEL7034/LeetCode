@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1514-path-with-maximum-probability](https://github.com/JOEL7034/LeetCode/tree/master/1514-path-with-maximum-probability) |
 | [1901-find-a-peak-element-ii](https://github.com/JOEL7034/LeetCode/tree/master/1901-find-a-peak-element-ii) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/JOEL7034/LeetCode/tree/master/3411-maximum-subarray-with-equal-products) |
+| [3507-minimum-pair-removal-to-sort-array-i](https://github.com/JOEL7034/LeetCode/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 ## String
 |  |
 | ------- |
@@ -124,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/JOEL7034/LeetCode/tree/master/0067-add-binary) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/JOEL7034/LeetCode/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3360-stone-removal-game](https://github.com/JOEL7034/LeetCode/tree/master/3360-stone-removal-game) |
+| [3507-minimum-pair-removal-to-sort-array-i](https://github.com/JOEL7034/LeetCode/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -150,6 +152,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0061-rotate-list](https://github.com/JOEL7034/LeetCode/tree/master/0061-rotate-list) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/JOEL7034/LeetCode/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0141-linked-list-cycle](https://github.com/JOEL7034/LeetCode/tree/master/0141-linked-list-cycle) |
+| [3507-minimum-pair-removal-to-sort-array-i](https://github.com/JOEL7034/LeetCode/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 ## Sorting
 |  |
 | ------- |
@@ -249,6 +252,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0781-rabbits-in-forest](https://github.com/JOEL7034/LeetCode/tree/master/0781-rabbits-in-forest) |
 | [1202-smallest-string-with-swaps](https://github.com/JOEL7034/LeetCode/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/JOEL7034/LeetCode/tree/master/1357-apply-discount-every-n-orders) |
+| [3507-minimum-pair-removal-to-sort-array-i](https://github.com/JOEL7034/LeetCode/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 ## Counting
 |  |
 | ------- |
@@ -293,6 +297,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0420-strong-password-checker](https://github.com/JOEL7034/LeetCode/tree/master/0420-strong-password-checker) |
 | [0743-network-delay-time](https://github.com/JOEL7034/LeetCode/tree/master/0743-network-delay-time) |
 | [1514-path-with-maximum-probability](https://github.com/JOEL7034/LeetCode/tree/master/1514-path-with-maximum-probability) |
+| [3507-minimum-pair-removal-to-sort-array-i](https://github.com/JOEL7034/LeetCode/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 ## Shortest Path
 |  |
 | ------- |
@@ -387,4 +392,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3411-maximum-subarray-with-equal-products](https://github.com/JOEL7034/LeetCode/tree/master/3411-maximum-subarray-with-equal-products) |
+## Doubly-Linked List
+|  |
+| ------- |
+| [3507-minimum-pair-removal-to-sort-array-i](https://github.com/JOEL7034/LeetCode/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
+## Ordered Set
+|  |
+| ------- |
+| [3507-minimum-pair-removal-to-sort-array-i](https://github.com/JOEL7034/LeetCode/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 <!---LeetCode Topics End-->
