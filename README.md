@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/JOEL7034/LeetCode/tree/master/0169-majority-element) |
 | [0200-number-of-islands](https://github.com/JOEL7034/LeetCode/tree/master/0200-number-of-islands) |
 | [0217-contains-duplicate](https://github.com/JOEL7034/LeetCode/tree/master/0217-contains-duplicate) |
+| [0322-coin-change](https://github.com/JOEL7034/LeetCode/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/JOEL7034/LeetCode/tree/master/0416-partition-equal-subset-sum) |
 | [0417-pacific-atlantic-water-flow](https://github.com/JOEL7034/LeetCode/tree/master/0417-pacific-atlantic-water-flow) |
 | [0733-flood-fill](https://github.com/JOEL7034/LeetCode/tree/master/0733-flood-fill) |
@@ -138,6 +139,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0118-pascals-triangle](https://github.com/JOEL7034/LeetCode/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/JOEL7034/LeetCode/tree/master/0119-pascals-triangle-ii) |
 | [0120-triangle](https://github.com/JOEL7034/LeetCode/tree/master/0120-triangle) |
+| [0322-coin-change](https://github.com/JOEL7034/LeetCode/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/JOEL7034/LeetCode/tree/master/0416-partition-equal-subset-sum) |
 ## Memoization
 |  |
@@ -224,6 +226,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/JOEL7034/LeetCode/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/JOEL7034/LeetCode/tree/master/0207-course-schedule) |
 | [0226-invert-binary-tree](https://github.com/JOEL7034/LeetCode/tree/master/0226-invert-binary-tree) |
+| [0322-coin-change](https://github.com/JOEL7034/LeetCode/tree/master/0322-coin-change) |
 | [0417-pacific-atlantic-water-flow](https://github.com/JOEL7034/LeetCode/tree/master/0417-pacific-atlantic-water-flow) |
 | [0733-flood-fill](https://github.com/JOEL7034/LeetCode/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/JOEL7034/LeetCode/tree/master/0743-network-delay-time) |
@@ -320,6 +323,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Knapsack Problem
 |  |
 | ------- |
+| [0322-coin-change](https://github.com/JOEL7034/LeetCode/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/JOEL7034/LeetCode/tree/master/0416-partition-equal-subset-sum) |
 ## 0-1 Knapsack
 |  |
@@ -400,4 +404,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/JOEL7034/LeetCode/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/JOEL7034/LeetCode/tree/master/0322-coin-change) |
 <!---LeetCode Topics End-->
